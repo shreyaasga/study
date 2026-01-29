@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+motor
+pydantic
+python-dotenv
+PyPDF2
+groq
+sentence-transformers
+scikit-learn
+numpy
+pymongo
+python-multipart
+# Added missing dependencies
+requests
+beautifulsoup4
+

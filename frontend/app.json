@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "Genie Study Companion",
+    "slug": "genie-study-companion",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.genie.studycompanion",
+      "permissions": [
+        "android.permission.DETECT_SCREEN_CAPTURE"
+      ]
+    },
+    "extra": {
+      "backendUrl": "http://localhost:8001"
+    }
+  }
+}
